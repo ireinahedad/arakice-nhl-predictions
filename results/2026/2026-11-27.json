@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-27",
+  "source": "https://api-web.nhle.com/v1/score/2026-11-27",
+  "games": [
+    {
+      "gameId": "2026020400",
+      "home": "BOS",
+      "away": "TOR",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020401",
+      "home": "NJD",
+      "away": "CGY",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020402",
+      "home": "NSH",
+      "away": "UTA",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 6,
+      "lastPeriodType": "SO"
+    },
+    {
+      "gameId": "2026020403",
+      "home": "STL",
+      "away": "DAL",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020404",
+      "home": "TBL",
+      "away": "OTT",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 6,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020405",
+      "home": "PHI",
+      "away": "VAN",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020406",
+      "home": "WSH",
+      "away": "FLA",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020407",
+      "home": "CBJ",
+      "away": "DET",
+      "state": "final",
+      "homeScore": 0,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020408",
+      "home": "MIN",
+      "away": "COL",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 4,
+      "lastPeriodType": "SO"
+    },
+    {
+      "gameId": "2026020409",
+      "home": "ANA",
+      "away": "LAK",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 5,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020410",
+      "home": "SJS",
+      "away": "VGK",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 1,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020411",
+      "home": "CHI",
+      "away": "NYR",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 1,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020412",
+      "home": "NYI",
+      "away": "WPG",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020413",
+      "home": "BUF",
+      "away": "PIT",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 6,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020414",
+      "home": "EDM",
+      "away": "SEA",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 4,
+      "lastPeriodType": "REG"
+    }
+  ]
+}

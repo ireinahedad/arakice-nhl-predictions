@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-27T21:22:03.989Z",
+  "generatedAt": "2026-11-28T20:10:25.423Z",
   "publisher": "ArakIce",
   "rules": "A game counts if the commit adding its file precedes the scheduled start and the file was never modified. Results: public NHL score feed.",
   "counts": {
-    "settled": 148,
+    "settled": 152,
     "pending": 0,
     "void": 0,
     "notEligible": 0
   },
   "summary": {
-    "games": 148,
+    "games": 152,
     "homeWin": {
-      "n": 148,
-      "logLoss": 0.68504,
-      "brier": 0.24549,
-      "accuracy": 0.5676
+      "n": 152,
+      "logLoss": 0.69286,
+      "brier": 0.24927,
+      "accuracy": 0.5526
     },
     "homeMinus1_5": {
-      "n": 148,
-      "logLoss": 0.55535,
-      "brier": 0.18556
+      "n": 152,
+      "logLoss": 0.55216,
+      "brier": 0.1841
     },
     "awayMinus1_5": {
-      "n": 148,
-      "logLoss": 0.58629,
-      "brier": 0.20012
+      "n": 152,
+      "logLoss": 0.60573,
+      "brier": 0.20838
     },
     "calibrationHomeWin": [
       {
@@ -35,9 +35,9 @@
       },
       {
         "bin": "0.3-0.4",
-        "n": 11,
-        "meanPredicted": 0.3484,
-        "observed": 0.1818
+        "n": 12,
+        "meanPredicted": 0.3478,
+        "observed": 0.25
       },
       {
         "bin": "0.4-0.5",
@@ -47,15 +47,15 @@
       },
       {
         "bin": "0.5-0.6",
-        "n": 53,
-        "meanPredicted": 0.5416,
-        "observed": 0.4528
+        "n": 55,
+        "meanPredicted": 0.5425,
+        "observed": 0.4364
       },
       {
         "bin": "0.6-0.7",
-        "n": 29,
-        "meanPredicted": 0.6419,
-        "observed": 0.5862
+        "n": 30,
+        "meanPredicted": 0.6436,
+        "observed": 0.5667
       },
       {
         "bin": "0.7-0.8",
@@ -76,6 +76,94 @@
     }
   },
   "games": [
+    {
+      "date": "2026-11-27",
+      "gameId": "2026020413",
+      "home": "BUF",
+      "away": "PIT",
+      "startTimeUTC": "2026-11-28T01:00:00.000Z",
+      "committedAt": "2026-11-27T22:19:36Z",
+      "commit": "bc6f4dd305288a889003351a4a3644bb1a5ab1e9",
+      "probabilities": {
+        "homeWin": 0.57321,
+        "homeMinus1_5": 0.3744,
+        "awayMinus1_5": 0.24397
+      },
+      "homeScore": 3,
+      "awayScore": 6,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": true
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "gameId": "2026020414",
+      "home": "EDM",
+      "away": "SEA",
+      "startTimeUTC": "2026-11-28T01:00:00.000Z",
+      "committedAt": "2026-11-27T22:19:36Z",
+      "commit": "bc6f4dd305288a889003351a4a3644bb1a5ab1e9",
+      "probabilities": {
+        "homeWin": 0.69177,
+        "homeMinus1_5": 0.47908,
+        "awayMinus1_5": 0.14852
+      },
+      "homeScore": 2,
+      "awayScore": 4,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": true
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "gameId": "2026020412",
+      "home": "NYI",
+      "away": "WPG",
+      "startTimeUTC": "2026-11-28T00:30:00.000Z",
+      "committedAt": "2026-11-27T22:19:36Z",
+      "commit": "bc6f4dd305288a889003351a4a3644bb1a5ab1e9",
+      "probabilities": {
+        "homeWin": 0.56082,
+        "homeMinus1_5": 0.3496,
+        "awayMinus1_5": 0.24141
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": true
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "gameId": "2026020411",
+      "home": "CHI",
+      "away": "NYR",
+      "startTimeUTC": "2026-11-27T22:30:00.000Z",
+      "committedAt": "2026-11-27T22:19:36Z",
+      "commit": "bc6f4dd305288a889003351a4a3644bb1a5ab1e9",
+      "probabilities": {
+        "homeWin": 0.34085,
+        "homeMinus1_5": 0.16901,
+        "awayMinus1_5": 0.4292
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
     {
       "date": "2026-11-25",
       "gameId": "2026020398",

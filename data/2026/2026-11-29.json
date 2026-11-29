@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-29",
+  "publisher": "ArakIce",
+  "source": "arakiceML, independent of market odds",
+  "frozenAt": "2026-11-29T21:27:13.869Z",
+  "definitions": {
+    "homeWin": "P(home team wins), overtime and shootout included",
+    "homeMinus1_5": "P(home team wins by 2 or more goals)",
+    "awayMinus1_5": "P(away team wins by 2 or more goals)",
+    "goaliesConfirmed": "false = usual starter assumed",
+    "recordedAt": "when the model produced these numbers; the git push time proves they precede the game"
+  },
+  "games": [
+    {
+      "gameId": "2026020429",
+      "home": "BOS",
+      "away": "VAN",
+      "startTimeUTC": "2026-11-29T22:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.77084,
+        "homeMinus1_5": 0.57335,
+        "awayMinus1_5": 0.10186
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-11-29T21:27:15.801Z"
+    }
+  ],
+  "excluded": [
+    {
+      "gameId": "2026020428",
+      "home": "CHI",
+      "away": "MIN",
+      "reason": "started"
+    }
+  ],
+  "disclaimer": "Model estimate. Not financial, legal or betting advice."
+}

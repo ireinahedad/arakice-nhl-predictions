@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-28T20:10:25.423Z",
+  "generatedAt": "2026-11-29T20:36:07.025Z",
   "publisher": "ArakIce",
   "rules": "A game counts if the commit adding its file precedes the scheduled start and the file was never modified. Results: public NHL score feed.",
   "counts": {
-    "settled": 152,
+    "settled": 164,
     "pending": 0,
     "void": 0,
     "notEligible": 0
   },
   "summary": {
-    "games": 152,
+    "games": 164,
     "homeWin": {
-      "n": 152,
-      "logLoss": 0.69286,
-      "brier": 0.24927,
-      "accuracy": 0.5526
+      "n": 164,
+      "logLoss": 0.68011,
+      "brier": 0.24314,
+      "accuracy": 0.5793
     },
     "homeMinus1_5": {
-      "n": 152,
-      "logLoss": 0.55216,
-      "brier": 0.1841
+      "n": 164,
+      "logLoss": 0.54885,
+      "brier": 0.18256
     },
     "awayMinus1_5": {
-      "n": 152,
-      "logLoss": 0.60573,
-      "brier": 0.20838
+      "n": 164,
+      "logLoss": 0.58953,
+      "brier": 0.20123
     },
     "calibrationHomeWin": [
       {
@@ -35,33 +35,33 @@
       },
       {
         "bin": "0.3-0.4",
-        "n": 12,
-        "meanPredicted": 0.3478,
-        "observed": 0.25
+        "n": 13,
+        "meanPredicted": 0.35,
+        "observed": 0.2308
       },
       {
         "bin": "0.4-0.5",
-        "n": 39,
-        "meanPredicted": 0.4489,
-        "observed": 0.359
+        "n": 42,
+        "meanPredicted": 0.449,
+        "observed": 0.3333
       },
       {
         "bin": "0.5-0.6",
-        "n": 55,
-        "meanPredicted": 0.5425,
-        "observed": 0.4364
+        "n": 59,
+        "meanPredicted": 0.5438,
+        "observed": 0.4576
       },
       {
         "bin": "0.6-0.7",
-        "n": 30,
-        "meanPredicted": 0.6436,
-        "observed": 0.5667
+        "n": 32,
+        "meanPredicted": 0.6448,
+        "observed": 0.5938
       },
       {
         "bin": "0.7-0.8",
-        "n": 11,
-        "meanPredicted": 0.7307,
-        "observed": 0.5455
+        "n": 13,
+        "meanPredicted": 0.7275,
+        "observed": 0.6154
       },
       {
         "bin": "0.8-0.9",
@@ -76,6 +76,270 @@
     }
   },
   "games": [
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020427",
+      "home": "SEA",
+      "away": "EDM",
+      "startTimeUTC": "2026-11-29T03:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.37692,
+        "homeMinus1_5": 0.20017,
+        "awayMinus1_5": 0.4008
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "lastPeriodType": "OT",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020425",
+      "home": "COL",
+      "away": "SJS",
+      "startTimeUTC": "2026-11-29T02:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.70594,
+        "homeMinus1_5": 0.50386,
+        "awayMinus1_5": 0.14583
+      },
+      "homeScore": 6,
+      "awayScore": 3,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": true,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020426",
+      "home": "LAK",
+      "away": "ANA",
+      "startTimeUTC": "2026-11-29T02:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.5706,
+        "homeMinus1_5": 0.36762,
+        "awayMinus1_5": 0.24206
+      },
+      "homeScore": 5,
+      "awayScore": 4,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020424",
+      "home": "DAL",
+      "away": "UTA",
+      "startTimeUTC": "2026-11-29T01:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.55887,
+        "homeMinus1_5": 0.35724,
+        "awayMinus1_5": 0.25151
+      },
+      "homeScore": 7,
+      "awayScore": 4,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": true,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020423",
+      "home": "PHI",
+      "away": "NYI",
+      "startTimeUTC": "2026-11-29T00:30:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.45943,
+        "homeMinus1_5": 0.2626,
+        "awayMinus1_5": 0.32406
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020417",
+      "home": "DET",
+      "away": "NSH",
+      "startTimeUTC": "2026-11-29T00:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.48578,
+        "homeMinus1_5": 0.28612,
+        "awayMinus1_5": 0.30356
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020418",
+      "home": "NJD",
+      "away": "WPG",
+      "startTimeUTC": "2026-11-29T00:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.63777,
+        "homeMinus1_5": 0.42549,
+        "awayMinus1_5": 0.18696
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020419",
+      "home": "NYR",
+      "away": "CGY",
+      "startTimeUTC": "2026-11-29T00:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.68651,
+        "homeMinus1_5": 0.4739,
+        "awayMinus1_5": 0.1523
+      },
+      "homeScore": 1,
+      "awayScore": 0,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020420",
+      "home": "PIT",
+      "away": "TOR",
+      "startTimeUTC": "2026-11-29T00:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.58362,
+        "homeMinus1_5": 0.37805,
+        "awayMinus1_5": 0.23063
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "lastPeriodType": "OT",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020421",
+      "home": "CAR",
+      "away": "OTT",
+      "startTimeUTC": "2026-11-29T00:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.71437,
+        "homeMinus1_5": 0.52009,
+        "awayMinus1_5": 0.14517
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020422",
+      "home": "STL",
+      "away": "WSH",
+      "startTimeUTC": "2026-11-29T00:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.53207,
+        "homeMinus1_5": 0.31856,
+        "awayMinus1_5": 0.25877
+      },
+      "homeScore": 1,
+      "awayScore": 4,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": true
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "gameId": "2026020416",
+      "home": "FLA",
+      "away": "TBL",
+      "startTimeUTC": "2026-11-28T23:00:00.000Z",
+      "committedAt": "2026-11-28T21:19:28Z",
+      "commit": "99018087cf72290a66d997df203f9b074890ab3b",
+      "probabilities": {
+        "homeWin": 0.40499,
+        "homeMinus1_5": 0.22652,
+        "awayMinus1_5": 0.38072
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "lastPeriodType": "REG",
+      "outcomes": {
+        "homeWin": false,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
     {
       "date": "2026-11-27",
       "gameId": "2026020413",

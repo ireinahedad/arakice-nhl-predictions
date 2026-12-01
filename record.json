@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-29T20:36:07.025Z",
+  "generatedAt": "2026-12-01T02:16:52.523Z",
   "publisher": "ArakIce",
   "rules": "A game counts if the commit adding its file precedes the scheduled start and the file was never modified. Results: public NHL score feed.",
   "counts": {
-    "settled": 164,
+    "settled": 165,
     "pending": 0,
     "void": 0,
     "notEligible": 0
   },
   "summary": {
-    "games": 164,
+    "games": 165,
     "homeWin": {
-      "n": 164,
-      "logLoss": 0.68011,
-      "brier": 0.24314,
-      "accuracy": 0.5793
+      "n": 165,
+      "logLoss": 0.67757,
+      "brier": 0.24198,
+      "accuracy": 0.5818
     },
     "homeMinus1_5": {
-      "n": 164,
-      "logLoss": 0.54885,
-      "brier": 0.18256
+      "n": 165,
+      "logLoss": 0.55069,
+      "brier": 0.18345
     },
     "awayMinus1_5": {
-      "n": 164,
-      "logLoss": 0.58953,
-      "brier": 0.20123
+      "n": 165,
+      "logLoss": 0.58661,
+      "brier": 0.20007
     },
     "calibrationHomeWin": [
       {
@@ -59,9 +59,9 @@
       },
       {
         "bin": "0.7-0.8",
-        "n": 13,
-        "meanPredicted": 0.7275,
-        "observed": 0.6154
+        "n": 14,
+        "meanPredicted": 0.7306,
+        "observed": 0.6429
       },
       {
         "bin": "0.8-0.9",
@@ -76,6 +76,28 @@
     }
   },
   "games": [
+    {
+      "date": "2026-11-29",
+      "gameId": "2026020429",
+      "home": "BOS",
+      "away": "VAN",
+      "startTimeUTC": "2026-11-29T22:00:00.000Z",
+      "committedAt": "2026-11-29T21:27:16Z",
+      "commit": "700a882d8b6aba6234fc5379f8c91603b1e12279",
+      "probabilities": {
+        "homeWin": 0.77084,
+        "homeMinus1_5": 0.57335,
+        "awayMinus1_5": 0.10186
+      },
+      "homeScore": 4,
+      "awayScore": 3,
+      "lastPeriodType": "OT",
+      "outcomes": {
+        "homeWin": true,
+        "homeMinus1_5": false,
+        "awayMinus1_5": false
+      }
+    },
     {
       "date": "2026-11-28",
       "gameId": "2026020427",

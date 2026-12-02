@@ -1,6 +1,6 @@
 # Track record
 
-Generated 2026-12-01T02:16:52.523Z by `scripts/build-record.mjs` from this repository's git history and the public NHL score feed. Do not edit by hand.
+Generated 2026-12-02T10:57:16.073Z by `scripts/build-record.mjs` from this repository's git history and the public NHL score feed. Do not edit by hand.
 
 **165 settled games** · 0 pending · 0 void · 0 not eligible (see `record.json`).
 

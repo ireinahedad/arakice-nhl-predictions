@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-02",
+  "publisher": "ArakIce",
+  "source": "arakiceML, independent of market odds",
+  "frozenAt": "2026-12-02T11:59:11.978Z",
+  "definitions": {
+    "homeWin": "P(home team wins), overtime and shootout included",
+    "homeMinus1_5": "P(home team wins by 2 or more goals)",
+    "awayMinus1_5": "P(away team wins by 2 or more goals)",
+    "goaliesConfirmed": "false = usual starter assumed",
+    "recordedAt": "when the model produced these numbers; the git push time proves they precede the game"
+  },
+  "games": [
+    {
+      "gameId": "2026020445",
+      "home": "MTL",
+      "away": "TBL",
+      "startTimeUTC": "2026-12-03T00:30:00.000Z",
+      "probabilities": {
+        "homeWin": 0.45529,
+        "homeMinus1_5": 0.26246,
+        "awayMinus1_5": 0.33116
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-02T11:59:12.535Z"
+    },
+    {
+      "gameId": "2026020446",
+      "home": "STL",
+      "away": "PIT",
+      "startTimeUTC": "2026-12-03T01:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.59737,
+        "homeMinus1_5": 0.39389,
+        "awayMinus1_5": 0.22276
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-02T11:59:12.975Z"
+    },
+    {
+      "gameId": "2026020447",
+      "home": "UTA",
+      "away": "WPG",
+      "startTimeUTC": "2026-12-03T02:30:00.000Z",
+      "probabilities": {
+        "homeWin": 0.62143,
+        "homeMinus1_5": 0.41094,
+        "awayMinus1_5": 0.19989
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-02T11:59:12.610Z"
+    }
+  ],
+  "excluded": [],
+  "disclaimer": "Model estimate. Not financial, legal or betting advice."
+}

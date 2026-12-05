@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-05",
+  "publisher": "ArakIce",
+  "source": "arakiceML, independent of market odds",
+  "frozenAt": "2026-12-05T21:29:56.982Z",
+  "definitions": {
+    "homeWin": "P(home team wins), overtime and shootout included",
+    "homeMinus1_5": "P(home team wins by 2 or more goals)",
+    "awayMinus1_5": "P(away team wins by 2 or more goals)",
+    "goaliesConfirmed": "false = usual starter assumed",
+    "recordedAt": "when the model produced these numbers; the git push time proves they precede the game"
+  },
+  "games": [
+    {
+      "gameId": "2026020469",
+      "home": "OTT",
+      "away": "TBL",
+      "startTimeUTC": "2026-12-06T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.46244,
+        "homeMinus1_5": 0.2667,
+        "awayMinus1_5": 0.32326
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.522Z"
+    },
+    {
+      "gameId": "2026020470",
+      "home": "NYR",
+      "away": "COL",
+      "startTimeUTC": "2026-12-06T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.48168,
+        "homeMinus1_5": 0.28297,
+        "awayMinus1_5": 0.3073
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.898Z"
+    },
+    {
+      "gameId": "2026020471",
+      "home": "CAR",
+      "away": "TOR",
+      "startTimeUTC": "2026-12-06T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.70007,
+        "homeMinus1_5": 0.48604,
+        "awayMinus1_5": 0.14173
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.589Z"
+    },
+    {
+      "gameId": "2026020472",
+      "home": "VGK",
+      "away": "WPG",
+      "startTimeUTC": "2026-12-06T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.60007,
+        "homeMinus1_5": 0.39042,
+        "awayMinus1_5": 0.21557
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.651Z"
+    },
+    {
+      "gameId": "2026020473",
+      "home": "MIN",
+      "away": "PHI",
+      "startTimeUTC": "2026-12-06T01:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.69657,
+        "homeMinus1_5": 0.48991,
+        "awayMinus1_5": 0.14934
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.712Z"
+    },
+    {
+      "gameId": "2026020474",
+      "home": "LAK",
+      "away": "UTA",
+      "startTimeUTC": "2026-12-06T03:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.47377,
+        "homeMinus1_5": 0.28211,
+        "awayMinus1_5": 0.32004
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.773Z"
+    },
+    {
+      "gameId": "2026020475",
+      "home": "VAN",
+      "away": "DAL",
+      "startTimeUTC": "2026-12-06T03:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.22735,
+        "homeMinus1_5": 0.1038,
+        "awayMinus1_5": 0.56807
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-05T21:29:57.835Z"
+    }
+  ],
+  "excluded": [
+    {
+      "gameId": "2026020464",
+      "home": "BOS",
+      "away": "DET",
+      "reason": "started"
+    },
+    {
+      "gameId": "2026020465",
+      "home": "MTL",
+      "away": "FLA",
+      "reason": "started"
+    },
+    {
+      "gameId": "2026020466",
+      "home": "NSH",
+      "away": "CBJ",
+      "reason": "started"
+    },
+    {
+      "gameId": "2026020467",
+      "home": "PIT",
+      "away": "NJD",
+      "reason": "started"
+    },
+    {
+      "gameId": "2026020468",
+      "home": "CGY",
+      "away": "WSH",
+      "reason": "started"
+    }
+  ],
+  "disclaimer": "Model estimate. Not financial, legal or betting advice."
+}

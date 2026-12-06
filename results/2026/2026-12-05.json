@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-05",
+  "source": "https://api-web.nhle.com/v1/score/2026-12-05",
+  "games": [
+    {
+      "gameId": "2026020464",
+      "home": "BOS",
+      "away": "DET",
+      "state": "final",
+      "homeScore": 6,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020465",
+      "home": "MTL",
+      "away": "FLA",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020466",
+      "home": "NSH",
+      "away": "CBJ",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020467",
+      "home": "PIT",
+      "away": "NJD",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 7,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020468",
+      "home": "CGY",
+      "away": "WSH",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 10,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020469",
+      "home": "OTT",
+      "away": "TBL",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 0,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020470",
+      "home": "NYR",
+      "away": "COL",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 4,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020471",
+      "home": "CAR",
+      "away": "TOR",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 3,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020472",
+      "home": "VGK",
+      "away": "WPG",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020473",
+      "home": "MIN",
+      "away": "PHI",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 1,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020474",
+      "home": "LAK",
+      "away": "UTA",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 1,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020475",
+      "home": "VAN",
+      "away": "DAL",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 5,
+      "lastPeriodType": "REG"
+    }
+  ]
+}

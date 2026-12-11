@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "publisher": "ArakIce",
+  "source": "arakiceML, independent of market odds",
+  "frozenAt": "2026-12-11T06:48:36.943Z",
+  "definitions": {
+    "homeWin": "P(home team wins), overtime and shootout included",
+    "homeMinus1_5": "P(home team wins by 2 or more goals)",
+    "awayMinus1_5": "P(away team wins by 2 or more goals)",
+    "goaliesConfirmed": "false = usual starter assumed",
+    "recordedAt": "when the model produced these numbers; the git push time proves they precede the game"
+  },
+  "games": [
+    {
+      "gameId": "2026020510",
+      "home": "DET",
+      "away": "NYR",
+      "startTimeUTC": "2026-12-12T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.46088,
+        "homeMinus1_5": 0.26711,
+        "awayMinus1_5": 0.32643
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-11T06:48:39.097Z"
+    },
+    {
+      "gameId": "2026020511",
+      "home": "PHI",
+      "away": "CGY",
+      "startTimeUTC": "2026-12-12T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.65668,
+        "homeMinus1_5": 0.43883,
+        "awayMinus1_5": 0.16943
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-11T06:48:39.075Z"
+    },
+    {
+      "gameId": "2026020512",
+      "home": "CAR",
+      "away": "NYI",
+      "startTimeUTC": "2026-12-12T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.78178,
+        "homeMinus1_5": 0.59601,
+        "awayMinus1_5": 0.10089
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-11T06:48:39.253Z"
+    },
+    {
+      "gameId": "2026020513",
+      "home": "SJS",
+      "away": "LAK",
+      "startTimeUTC": "2026-12-12T03:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.40362,
+        "homeMinus1_5": 0.22705,
+        "awayMinus1_5": 0.38388
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-11T06:48:39.185Z"
+    }
+  ],
+  "excluded": [],
+  "disclaimer": "Model estimate. Not financial, legal or betting advice."
+}

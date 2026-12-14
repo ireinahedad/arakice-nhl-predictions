@@ -1,14 +1,14 @@
 # Track record
 
-Generated 2026-12-13T04:32:35.270Z by `scripts/build-record.mjs` from this repository's git history and the public NHL score feed. Do not edit by hand.
+Generated 2026-12-14T03:48:37.821Z by `scripts/build-record.mjs` from this repository's git history and the public NHL score feed. Do not edit by hand.
 
-**205 settled games** · 13 pending · 0 void · 0 not eligible (see `record.json`).
+**218 settled games** · 4 pending · 0 void · 0 not eligible (see `record.json`).
 
 | Market | Games | Log-loss | Brier | Accuracy |
 |---|---:|---:|---:|---:|
-| Home win | 205 | 0.6637 | 0.2356 | 61.0% |
-| Home −1.5 | 205 | 0.5618 | 0.1887 | — |
-| Away −1.5 | 205 | 0.5579 | 0.1877 | — |
+| Home win | 218 | 0.6674 | 0.2372 | 61.0% |
+| Home −1.5 | 218 | 0.5572 | 0.1867 | — |
+| Away −1.5 | 218 | 0.5581 | 0.1880 | — |
 
 Lower log-loss and Brier are better. For reference, a constant 50% forecast scores log-loss 0.6932 and Brier 0.2500.
 
@@ -19,17 +19,30 @@ When the model says 60–70%, the home team should win about 60–70% of the tim
 | Predicted | Games | Mean predicted | Observed |
 |---|---:|---:|---:|
 | 0.2-0.3 | 3 | 26.4% | 33.3% |
-| 0.3-0.4 | 17 | 35.4% | 29.4% |
-| 0.4-0.5 | 55 | 44.9% | 32.7% |
-| 0.5-0.6 | 66 | 54.6% | 48.5% |
-| 0.6-0.7 | 41 | 64.4% | 63.4% |
-| 0.7-0.8 | 20 | 73.1% | 70.0% |
+| 0.3-0.4 | 19 | 35.4% | 26.3% |
+| 0.4-0.5 | 59 | 44.8% | 32.2% |
+| 0.5-0.6 | 68 | 54.7% | 48.5% |
+| 0.6-0.7 | 45 | 64.4% | 62.2% |
+| 0.7-0.8 | 21 | 73.3% | 66.7% |
 | 0.8-0.9 | 3 | 81.8% | 66.7% |
 
 ## Latest settled games
 
 | Date | Game | P(home win) | Final | Proof |
 |---|---|---:|---|---|
+| 2026-12-12 | VAN @ LAK | 76.8% | 3–2 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | NSH @ SEA | 40.5% | 3–2 (OT) | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | WSH @ COL | 61.5% | 2–0 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | STL @ DAL | 60.4% | 4–8 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | ANA @ BUF | 58.7% | 2–3 (OT) | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | VGK @ TOR | 42.1% | 3–4 (OT) | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | EDM @ OTT | 57.9% | 1–0 (OT) | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | FLA @ DET | 37.6% | 5–4 (SO) | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | UTA @ CHI | 31.9% | 7–1 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | PIT @ TBL | 69.5% | 2–1 (SO) | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | WPG @ MIN | 66.1% | 1–3 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | NJD @ BOS | 44.6% | 5–3 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
+| 2026-12-12 | MTL @ CBJ | 49.4% | 5–2 | [f41748c](https://github.com/ireinahedad/arakice-nhl-predictions/commit/f41748cbb593c5572e57b2860d9f2d6f1f07cb9d) |
 | 2026-12-11 | LAK @ SJS | 40.4% | 2–5 | [9312348](https://github.com/ireinahedad/arakice-nhl-predictions/commit/9312348ad5d7eaf65464f74c7c3a86c56ae50049) |
 | 2026-12-11 | NYR @ DET | 46.1% | 5–4 (OT) | [9312348](https://github.com/ireinahedad/arakice-nhl-predictions/commit/9312348ad5d7eaf65464f74c7c3a86c56ae50049) |
 | 2026-12-11 | CGY @ PHI | 65.7% | 0–4 | [9312348](https://github.com/ireinahedad/arakice-nhl-predictions/commit/9312348ad5d7eaf65464f74c7c3a86c56ae50049) |
@@ -47,18 +60,5 @@ When the model says 60–70%, the home team should win about 60–70% of the tim
 | 2026-12-05 | UTA @ LAK | 47.4% | 1–4 | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
 | 2026-12-05 | DAL @ VAN | 22.7% | 5–2 | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
 | 2026-12-05 | PHI @ MIN | 69.7% | 1–2 | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
-| 2026-12-05 | TBL @ OTT | 46.2% | 0–4 | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
-| 2026-12-05 | COL @ NYR | 48.2% | 4–3 (OT) | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
-| 2026-12-05 | TOR @ CAR | 70.0% | 3–4 (OT) | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
-| 2026-12-05 | WPG @ VGK | 60.0% | 2–3 | [60655fc](https://github.com/ireinahedad/arakice-nhl-predictions/commit/60655fcd5923eea2376f8dd1b382b5ebfe353dd6) |
-| 2026-12-04 | SEA @ ANA | 64.0% | 4–7 | [b896d4f](https://github.com/ireinahedad/arakice-nhl-predictions/commit/b896d4f58e4fce8db6e1cd3be2c32df4ec50d7c9) |
-| 2026-12-04 | BUF @ VAN | 37.5% | 6–4 | [b896d4f](https://github.com/ireinahedad/arakice-nhl-predictions/commit/b896d4f58e4fce8db6e1cd3be2c32df4ec50d7c9) |
-| 2026-12-04 | CHI @ STL | 77.9% | 0–3 | [b896d4f](https://github.com/ireinahedad/arakice-nhl-predictions/commit/b896d4f58e4fce8db6e1cd3be2c32df4ec50d7c9) |
-| 2026-12-04 | SJS @ NYI | 65.5% | 3–2 | [b896d4f](https://github.com/ireinahedad/arakice-nhl-predictions/commit/b896d4f58e4fce8db6e1cd3be2c32df4ec50d7c9) |
-| 2026-12-03 | DAL @ SEA | 36.9% | 3–4 | [34b5953](https://github.com/ireinahedad/arakice-nhl-predictions/commit/34b5953db2777ef9789c592429d9cc4c1d7b5549) |
-| 2026-12-03 | UTA @ VGK | 59.8% | 1–6 | [34b5953](https://github.com/ireinahedad/arakice-nhl-predictions/commit/34b5953db2777ef9789c592429d9cc4c1d7b5549) |
-| 2026-12-03 | MIN @ LAK | 43.0% | 5–3 | [34b5953](https://github.com/ireinahedad/arakice-nhl-predictions/commit/34b5953db2777ef9789c592429d9cc4c1d7b5549) |
-| 2026-12-03 | CHI @ NSH | 71.4% | 0–6 | [34b5953](https://github.com/ireinahedad/arakice-nhl-predictions/commit/34b5953db2777ef9789c592429d9cc4c1d7b5549) |
-| 2026-12-03 | BUF @ CGY | 42.3% | 4–0 | [34b5953](https://github.com/ireinahedad/arakice-nhl-predictions/commit/34b5953db2777ef9789c592429d9cc4c1d7b5549) |
 
 _Model estimates. Not financial, legal or betting advice._

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T05:58:27.625Z",
+  "generatedAt": "2026-12-16T21:07:39.557Z",
   "publisher": "ArakIce",
   "rules": "A game counts if the commit adding its file precedes the scheduled start and the file was never modified. Results: public NHL score feed.",
   "counts": {
     "settled": 233,
-    "pending": 0,
+    "pending": 4,
     "void": 0,
     "notEligible": 0
   },
@@ -5205,6 +5205,35 @@
   ],
   "notEligible": [],
   "void": [],
-  "pending": [],
+  "pending": [
+    {
+      "date": "2026-12-16",
+      "gameId": "2026020547",
+      "home": "PHI",
+      "away": "NYR",
+      "startTimeUTC": "2026-12-17T00:30:00.000Z"
+    },
+    {
+      "date": "2026-12-16",
+      "gameId": "2026020548",
+      "home": "COL",
+      "away": "NYI",
+      "startTimeUTC": "2026-12-17T02:00:00.000Z"
+    },
+    {
+      "date": "2026-12-16",
+      "gameId": "2026020549",
+      "home": "ANA",
+      "away": "VAN",
+      "startTimeUTC": "2026-12-17T02:00:00.000Z"
+    },
+    {
+      "date": "2026-12-16",
+      "gameId": "2026020550",
+      "home": "VGK",
+      "away": "SJS",
+      "startTimeUTC": "2026-12-17T03:00:00.000Z"
+    }
+  ],
   "disclaimer": "Model estimates. Not financial, legal or betting advice."
 }

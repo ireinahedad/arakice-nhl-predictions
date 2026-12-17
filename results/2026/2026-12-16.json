@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "source": "https://api-web.nhle.com/v1/score/2026-12-16",
+  "games": [
+    {
+      "gameId": "2026020547",
+      "home": "PHI",
+      "away": "NYR",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020548",
+      "home": "COL",
+      "away": "NYI",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 3,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020549",
+      "home": "ANA",
+      "away": "VAN",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020550",
+      "home": "VGK",
+      "away": "SJS",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 4,
+      "lastPeriodType": "SO"
+    }
+  ]
+}

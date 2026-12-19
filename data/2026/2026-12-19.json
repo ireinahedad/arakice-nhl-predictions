@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-19",
+  "publisher": "ArakIce",
+  "source": "arakiceML, independent of market odds",
+  "frozenAt": "2026-12-19T13:41:13.126Z",
+  "definitions": {
+    "homeWin": "P(home team wins), overtime and shootout included",
+    "homeMinus1_5": "P(home team wins by 2 or more goals)",
+    "awayMinus1_5": "P(away team wins by 2 or more goals)",
+    "goaliesConfirmed": "false = usual starter assumed",
+    "recordedAt": "when the model produced these numbers; the git push time proves they precede the game"
+  },
+  "games": [
+    {
+      "gameId": "2026020567",
+      "home": "NJD",
+      "away": "BOS",
+      "startTimeUTC": "2026-12-19T17:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.65846,
+        "homeMinus1_5": 0.44717,
+        "awayMinus1_5": 0.17311
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:14.308Z"
+    },
+    {
+      "gameId": "2026020568",
+      "home": "FLA",
+      "away": "CGY",
+      "startTimeUTC": "2026-12-19T18:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.71873,
+        "homeMinus1_5": 0.51998,
+        "awayMinus1_5": 0.13886
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:14.881Z"
+    },
+    {
+      "gameId": "2026020569",
+      "home": "EDM",
+      "away": "UTA",
+      "startTimeUTC": "2026-12-19T20:30:00.000Z",
+      "probabilities": {
+        "homeWin": 0.60612,
+        "homeMinus1_5": 0.39843,
+        "awayMinus1_5": 0.213
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:14.771Z"
+    },
+    {
+      "gameId": "2026020570",
+      "home": "TOR",
+      "away": "TBL",
+      "startTimeUTC": "2026-12-20T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.37397,
+        "homeMinus1_5": 0.20115,
+        "awayMinus1_5": 0.40765
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:14.889Z"
+    },
+    {
+      "gameId": "2026020571",
+      "home": "WSH",
+      "away": "STL",
+      "startTimeUTC": "2026-12-20T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.61353,
+        "homeMinus1_5": 0.40282,
+        "awayMinus1_5": 0.20526
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:15.058Z"
+    },
+    {
+      "gameId": "2026020572",
+      "home": "CBJ",
+      "away": "LAK",
+      "startTimeUTC": "2026-12-20T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.47075,
+        "homeMinus1_5": 0.26963,
+        "awayMinus1_5": 0.312
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:15.051Z"
+    },
+    {
+      "gameId": "2026020573",
+      "home": "MIN",
+      "away": "MTL",
+      "startTimeUTC": "2026-12-20T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.60613,
+        "homeMinus1_5": 0.39161,
+        "awayMinus1_5": 0.20726
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:15.169Z"
+    },
+    {
+      "gameId": "2026020574",
+      "home": "WPG",
+      "away": "DAL",
+      "startTimeUTC": "2026-12-20T00:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.43187,
+        "homeMinus1_5": 0.25356,
+        "awayMinus1_5": 0.36301
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:15.164Z"
+    },
+    {
+      "gameId": "2026020575",
+      "home": "VAN",
+      "away": "SJS",
+      "startTimeUTC": "2026-12-20T03:00:00.000Z",
+      "probabilities": {
+        "homeWin": 0.38779,
+        "homeMinus1_5": 0.2076,
+        "awayMinus1_5": 0.38966
+      },
+      "goaliesConfirmed": false,
+      "modelVersion": "score-nhl-v1.0",
+      "recordedAt": "2026-12-19T13:41:15.504Z"
+    }
+  ],
+  "excluded": [],
+  "disclaimer": "Model estimate. Not financial, legal or betting advice."
+}

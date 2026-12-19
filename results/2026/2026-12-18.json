@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "source": "https://api-web.nhle.com/v1/score/2026-12-18",
+  "games": [
+    {
+      "gameId": "2026020560",
+      "home": "OTT",
+      "away": "CHI",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 5,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020561",
+      "home": "NYR",
+      "away": "NSH",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 5,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020562",
+      "home": "PHI",
+      "away": "DET",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020563",
+      "home": "PIT",
+      "away": "SEA",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 4,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020559",
+      "home": "BUF",
+      "away": "MTL",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 3,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020564",
+      "home": "MIN",
+      "away": "ANA",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020565",
+      "home": "COL",
+      "away": "CAR",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 4,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020566",
+      "home": "VGK",
+      "away": "NYI",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 3,
+      "lastPeriodType": "OT"
+    }
+  ]
+}

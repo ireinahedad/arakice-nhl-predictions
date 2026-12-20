@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-19",
+  "source": "https://api-web.nhle.com/v1/score/2026-12-19",
+  "games": [
+    {
+      "gameId": "2026020567",
+      "home": "NJD",
+      "away": "BOS",
+      "state": "final",
+      "homeScore": 5,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020568",
+      "home": "FLA",
+      "away": "CGY",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 1,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020569",
+      "home": "EDM",
+      "away": "UTA",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 2,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020570",
+      "home": "TOR",
+      "away": "TBL",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 5,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020571",
+      "home": "WSH",
+      "away": "STL",
+      "state": "final",
+      "homeScore": 2,
+      "awayScore": 5,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020572",
+      "home": "CBJ",
+      "away": "LAK",
+      "state": "final",
+      "homeScore": 6,
+      "awayScore": 5,
+      "lastPeriodType": "SO"
+    },
+    {
+      "gameId": "2026020573",
+      "home": "MIN",
+      "away": "MTL",
+      "state": "final",
+      "homeScore": 3,
+      "awayScore": 4,
+      "lastPeriodType": "OT"
+    },
+    {
+      "gameId": "2026020574",
+      "home": "WPG",
+      "away": "DAL",
+      "state": "final",
+      "homeScore": 4,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    },
+    {
+      "gameId": "2026020575",
+      "home": "VAN",
+      "away": "SJS",
+      "state": "final",
+      "homeScore": 1,
+      "awayScore": 2,
+      "lastPeriodType": "REG"
+    }
+  ]
+}

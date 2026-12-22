@@ -1,5 +1,34 @@
 # ArakIce NHL predictions — public record
 
+An NHL forecasting model that **ties the betting market's closing line over 13,846 games**, with its live
+predictions committed here every morning before the games.
+
+**[Track record](RECORD.md)** · **[Research summary](https://ireinahedad.vercel.app/en/research/forecasting-hockey-against-the-market)** · **[Live app](https://arakice.com)** · Built by [Ireina Hedad](https://ireinahedad.vercel.app/en)
+
+## The result
+
+Walk-forward backtest, 2015-16 to November 2026: each season is predicted using earlier seasons only.
+
+| Test | Model | Market | Verdict |
+|---|---|---|---|
+| Winner, log-loss difference vs. the closing line (13,846 games) | −0.0006 | reference | Tie (z = −0.8) |
+| Winners called correctly (10,121 games) | 60.0% | 59.1% | Close |
+| Total goals, log-loss | 0.7017 | 0.6909 | Market wins (z = 6.35) |
+| Return on 3,405 simulated bets | −1.4% (SE 1.9%) | — | No profit shown |
+
+The model does beat the *morning* price, so I tested why. Without what it knows about that night's goalie
+and lineup, most of the edge goes away: it was mainly information the market did not have yet.
+
+![Bar chart. Closing line value net of placebo, in probability points. Morning price: 0.54 for the full model, 0.09 without goalie and lineup. Opening price: 1.13 for the full model, 0.63 without.](docs/lineup-ablation.png)
+
+**How it works:** XGBoost predicts each team's expected goals, a Markov chain plays the end of the game (empty
+net included), and every probability comes from one score matrix. A logistic correction adjusts the winner.
+
+**Data:** [MoneyPuck.com](https://moneypuck.com), the NHL public API, the SBRO odds archive and The Odds API.
+Built with the help of an AI coding assistant (Claude).
+
+## The public record
+
 Pre-game NHL probabilities from the [ArakIce](https://arakice.com) model, committed here **every morning
 before the games**, then scored against the final results. The point is a record nobody can quietly edit:
 each day is one commit, made before puck drop, and never changed afterwards.
@@ -21,7 +50,8 @@ One file per NHL game day, `data/YYYY/YYYY-MM-DD.json`, written around 15:00 UTC
 | `excluded` | games left out of the day's file, with the reason (e.g. starting too soon) |
 
 The model takes **no betting odds as input**: its numbers come out identical with or without market prices.
-Only probabilities and results are published here. There are no odds, no betting returns and no picks.
+The daily files and the track record hold only probabilities and results: no odds, no betting returns and
+no picks. The market comparison above is a separate backtest.
 
 ## How the record is scored
 

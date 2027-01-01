@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:54:23.666Z",
+  "generatedAt": "2027-01-01T19:55:16.197Z",
   "publisher": "ArakIce",
   "rules": "A game counts if the commit adding its file precedes the scheduled start and the file was never modified. Results: public NHL score feed.",
   "counts": {
